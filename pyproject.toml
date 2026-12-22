@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asm-discover"
+version = "1.1.0"
+description = "Passive-first external attack-surface asset discovery orchestrator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "asm-discover contributors" }]
+keywords = ["attack-surface", "asset-discovery", "osint", "subdomains", "recon"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+
+[project.scripts]
+asm-discover = "asm_discover:main"
+
+[project.urls]
+Repository = "https://github.com/appsec01ey/asm-discover"
+Issues = "https://github.com/appsec01ey/asm-discover/issues"
+
+[tool.setuptools]
+py-modules = ["asm_discover"]
